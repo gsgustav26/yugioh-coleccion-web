@@ -1,0 +1,234 @@
+{
+  "id": "elfnote",
+  "nombre": "Ars Magna Elfnote",
+  "tipo": "Combo",
+  "funda": "",
+  "nota": "Deck nuevo (30-11-2026). Todavía no tienes cartas propias del deck: se arma desde la lista objetivo.",
+  "main": [],
+  "extra": [],
+  "side": [],
+  "conseguir": [],
+  "sidePlan": [],
+  "plan": {
+    "puesto": 2,
+    "nivel": "Segundo deck",
+    "veredicto": "GS eligió Elfnote como segundo deck (30-11-2026): le gustan los decks de combo y es el deck número uno del último mes (60 tops y 9 torneos ganados en 300 listas). Riesgo: por ser el mejor, es el primer candidato a recibir golpes en la próxima banlist.",
+    "cambios": [
+      "Lista objetivo = la típica de las 60 listas de torneo (25-oct a 22-nov-2026), sin las 2 Hey, Space Trunade! (≈ $60 c/u).",
+      "Hand traps compartidas con el Unchained (Ash, Ghost Ogre, Fuwalos, Droll, Veiler, Impermanence) y side compartido (Typhoon, Purulia): se pasan de caja según el deck que lleves. Por eso salen en «Puede esperar» y no en la foto Busco.",
+      "Lo caro: 3 Elfnote Regina (≈ $9), 2 Ars Magna the Finite and the Infinite (≈ $7-9), Artmage Diactorus (≈ $13). Main + Extra ≈ $80-92 de referencia.",
+      "El side propio solo pide 3 Skull Meister; faltan 7 lugares de side por decidir cuando lo pruebes."
+    ]
+  },
+  "guia": null,
+  "prioridades": {
+    "10045474": "esperar",
+    "14558127": "esperar",
+    "14883228": "esperar",
+    "29301450": "esperar",
+    "42141493": "esperar",
+    "59438930": "esperar",
+    "84192580": "esperar",
+    "94145021": "esperar",
+    "97268402": "esperar"
+  },
+  "objetivo": {
+    "fuente": "Lista típica de Ars Magna Elfnote en 60 listas de torneo (YGOPRODeck, 25-oct a 22-nov-2026; ej. Winner UK Open London), sin Hey, Space Trunade!",
+    "main": [
+      {
+        "id": 13597785,
+        "nombre": "Elfnote Lucina",
+        "cantidad": 3
+      },
+      {
+        "id": 56651978,
+        "nombre": "Elfnote Regina",
+        "cantidad": 3
+      },
+      {
+        "id": 14558127,
+        "nombre": "Ash Blossom & Joyous Spring",
+        "cantidad": 3
+      },
+      {
+        "id": 12375297,
+        "nombre": "Elfnote Power Patron",
+        "cantidad": 2
+      },
+      {
+        "id": 70488851,
+        "nombre": "Vidolium the Unstable Power Patron of Unity",
+        "cantidad": 2
+      },
+      {
+        "id": 97556336,
+        "nombre": "Medius the Pure",
+        "cantidad": 2
+      },
+      {
+        "id": 36270527,
+        "nombre": "Ars Magna the Finite and the Infinite",
+        "cantidad": 2
+      },
+      {
+        "id": 37279096,
+        "nombre": "Ars Magna \"Citrinitas\"",
+        "cantidad": 2
+      },
+      {
+        "id": 85976588,
+        "nombre": "Elfnote Fortuna",
+        "cantidad": 1
+      },
+      {
+        "id": 90875418,
+        "nombre": "Theorealized Medius",
+        "cantidad": 1
+      },
+      {
+        "id": 62368221,
+        "nombre": "Ars Magna the Corruption and the Purification",
+        "cantidad": 1
+      },
+      {
+        "id": 25661743,
+        "nombre": "Prohibited Power Patron Portal - Terminus",
+        "cantidad": 1
+      },
+      {
+        "id": 24092792,
+        "nombre": "Elfnotes: Rhapsodia of Madness",
+        "cantidad": 1
+      },
+      {
+        "id": 59438930,
+        "nombre": "Ghost Ogre & Snow Rabbit",
+        "cantidad": 3
+      },
+      {
+        "id": 42141493,
+        "nombre": "Mulcharmy Fuwalos",
+        "cantidad": 3
+      },
+      {
+        "id": 99753860,
+        "nombre": "Ars Magna the Division and the Union",
+        "cantidad": 1
+      },
+      {
+        "id": 10266279,
+        "nombre": "Junoldo the Shadespirit Power Patron",
+        "cantidad": 1
+      },
+      {
+        "id": 36709484,
+        "nombre": "Theorealize Past Lull",
+        "cantidad": 1
+      },
+      {
+        "id": 94145021,
+        "nombre": "Droll & Lock Bird",
+        "cantidad": 1
+      },
+      {
+        "id": 48739627,
+        "nombre": "Theorealize",
+        "cantidad": 1
+      },
+      {
+        "id": 97268402,
+        "nombre": "Effect Veiler",
+        "cantidad": 3
+      },
+      {
+        "id": 26237713,
+        "nombre": "Pendulum Treasure",
+        "cantidad": 2
+      },
+      {
+        "id": 10045474,
+        "nombre": "Infinite Impermanence",
+        "cantidad": 3
+      }
+    ],
+    "extra": [
+      {
+        "id": 5559570,
+        "nombre": "Elfnote June Pride",
+        "cantidad": 1
+      },
+      {
+        "id": 42302563,
+        "nombre": "Elfnote Seraphim Strelitzia",
+        "cantidad": 1
+      },
+      {
+        "id": 4063756,
+        "nombre": "Mediclius the Extraordinary Power Patron",
+        "cantidad": 1
+      },
+      {
+        "id": 31822037,
+        "nombre": "Purification Power Patron",
+        "cantidad": 1
+      },
+      {
+        "id": 29301450,
+        "nombre": "S:P Little Knight",
+        "cantidad": 1
+      },
+      {
+        "id": 27184601,
+        "nombre": "Artmage Diactorus",
+        "cantidad": 1
+      },
+      {
+        "id": 60465049,
+        "nombre": "Psychic End Punisher",
+        "cantidad": 1
+      },
+      {
+        "id": 8165596,
+        "nombre": "Number 90: Galaxy-Eyes Photon Lord",
+        "cantidad": 1
+      },
+      {
+        "id": 87188910,
+        "nombre": "Ravenous Crocodragon Archethys",
+        "cantidad": 1
+      },
+      {
+        "id": 37706769,
+        "nombre": "The Executor of the Underworld - Pluto",
+        "cantidad": 1
+      },
+      {
+        "id": 5914858,
+        "nombre": "Junora the Power Patron of Tuning",
+        "cantidad": 1
+      },
+      {
+        "id": 8264361,
+        "nombre": "Dharc the Dark Charmer, Gloomy",
+        "cantidad": 1
+      }
+    ],
+    "side": [
+      {
+        "id": 14883228,
+        "nombre": "Typhoon",
+        "cantidad": 3
+      },
+      {
+        "id": 84192580,
+        "nombre": "Mulcharmy Purulia",
+        "cantidad": 2
+      },
+      {
+        "id": 67750322,
+        "nombre": "Skull Meister",
+        "cantidad": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "branded",
+  "nombre": "Branded Despia",
+  "tipo": "fun (32 cartas, faltan 8)",
+  "funda": "Blanco",
+  "nota": "",
+  "main": [
+    {
+      "id": 62962630,
+      "nombre": "Aluber the Jester of Despia",
+      "cantidad": 3
+    },
+    {
+      "id": 68468459,
+      "nombre": "Fallen of Albaz",
+      "cantidad": 3
+    },
+    {
+      "id": 81555617,
+      "nombre": "Ad Libitum of Despia",
+      "cantidad": 1
+    },
+    {
+      "id": 36577931,
+      "nombre": "Despian Tragedy",
+      "cantidad": 2
+    },
+    {
+      "id": 95515789,
+      "nombre": "Blazing Cartesia, the Virtuous",
+      "cantidad": 2
+    },
+    {
+      "id": 45883110,
+      "nombre": "Guiding Quem, the Virtuous",
+      "cantidad": 1
+    },
+    {
+      "id": 25451383,
+      "nombre": "Albion the Shrouded Dragon",
+      "cantidad": 1
+    },
+    {
+      "id": 28674152,
+      "nombre": "Radian, the Multidimensional Kaiju",
+      "cantidad": 1
+    },
+    {
+      "id": 36956512,
+      "nombre": "Gadarla, the Mystery Dust Kaiju",
+      "cantidad": 1
+    },
+    {
+      "id": 29726552,
+      "nombre": "Kumongous, the Sticky String Kaiju",
+      "cantidad": 1
+    },
+    {
+      "id": 93332803,
+      "nombre": "Dogoran, the Mad Flame Kaiju",
+      "cantidad": 1
+    },
+    {
+      "id": 59438930,
+      "nombre": "Ghost Ogre & Snow Rabbit",
+      "cantidad": 1
+    },
+    {
+      "id": 48770333,
+      "nombre": "Thunder King, the Lightningstrike Kaiju",
+      "cantidad": 1
+    },
+    {
+      "id": 36637374,
+      "nombre": "Branded Opening",
+      "cantidad": 1
+    },
+    {
+      "id": 44362883,
+      "nombre": "Branded Fusion",
+      "cantidad": 1
+    },
+    {
+      "id": 6498706,
+      "nombre": "Fusion Deployment",
+      "cantidad": 3
+    },
+    {
+      "id": 34995106,
+      "nombre": "Branded in White",
+      "cantidad": 1
+    },
+    {
+      "id": 82738008,
+      "nombre": "Branded in Red",
+      "cantidad": 1
+    },
+    {
+      "id": 1475311,
+      "nombre": "Allure of Darkness",
+      "cantidad": 2
+    },
+    {
+      "id": 56787189,
+      "nombre": "New Frontier",
+      "cantidad": 1
+    },
+    {
+      "id": 17751597,
+      "nombre": "Branded Retribution",
+      "cantidad": 1
+    },
+    {
+      "id": 6763530,
+      "nombre": "Branded Banishment",
+      "cantidad": 1
+    }
+  ],
+  "extra": [
+    {
+      "id": 44146295,
+      "nombre": "Mirrorjade the Iceblade Dragon",
+      "cantidad": 2
+    },
+    {
+      "id": 38811586,
+      "nombre": "Albion the Sanctifire Dragon",
+      "cantidad": 1
+    },
+    {
+      "id": 41373230,
+      "nombre": "Titaniklad the Ash Dragon",
+      "cantidad": 1
+    },
+    {
+      "id": 24915933,
+      "nombre": "Granguignol the Dusk Dragon",
+      "cantidad": 1
+    },
+    {
+      "id": 1906812,
+      "nombre": "Sprind the Irondash Dragon",
+      "cantidad": 1
+    },
+    {
+      "id": 11321089,
+      "nombre": "Guardian Chimera",
+      "cantidad": 1
+    },
+    {
+      "id": 72272462,
+      "nombre": "Despian Quaeritis",
+      "cantidad": 1
+    },
+    {
+      "id": 69946549,
+      "nombre": "Predaplant Dragostapelia",
+      "cantidad": 1
+    },
+    {
+      "id": 6855503,
+      "nombre": "Masquerade the Blazing Dragon",
+      "cantidad": 1
+    }
+  ],
+  "side": [],
+  "conseguir": [],
+  "sidePlan": [],
+  "guia": {
+    "idea": "Fusiones con Fallen of Albaz y Despia: haces fusiones desde la mano o el deck con Branded Fusion y Mirrorjade/Albion, y trampas que reciclan. Le faltan 8 cartas: completa con la lista «Por conseguir».",
+    "clave": [
+      "Aluber the Jester of Despia: al invocarse busca una mágica/trampa Branded.",
+      "Fallen of Albaz: hace fusión usando monstruos del rival como material.",
+      "Branded Fusion (limitada): fusión de un monstruo que menciona a Albaz usando 2 monstruos de la mano, deck o campo.",
+      "Mirrorjade the Iceblade Dragon: manda una fusión de Albaz del Extra al cementerio para desterrar un monstruo del campo (efecto rápido).",
+      "Branded in Red / White: buscan y reciclan."
+    ],
+    "combo": [
+      "Invoca normal Aluber → busca Branded Fusion.",
+      "Branded Fusion: Albaz + un monstruo del deck (por ejemplo un Despia) → Albion the Sanctifire Dragon o Titaniklad the Ash Dragon (Mirrorjade necesita Albaz + un monstruo del Extra).",
+      "En la End Phase, las fusiones que fueron al cementerio buscan más piezas Branded/Despia."
+    ],
+    "consejos": [
+      "El turno de Branded Fusion solo puedes sacar Fusiones del Extra: no lo mezcles con Links.",
+      "Con 32 cartas el deck no es legal: necesita 40 (la app te lo avisa)."
+    ]
+  },
+  "plan": {
+    "puesto": 9,
+    "nivel": "Casual",
+    "veredicto": "Solo casual (decisión de GS, 30-11-2026): se juega con lo que tiene y no se le compra nada; las compras van a Unchained y Elfnote.",
+    "cambios": []
+  }
+}

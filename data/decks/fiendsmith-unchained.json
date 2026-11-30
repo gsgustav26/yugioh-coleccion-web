@@ -1,0 +1,455 @@
+{
+  "id": "fiendsmith-unchained",
+  "nombre": "Fiendsmith Unchained",
+  "tipo": "Combo",
+  "funda": "",
+  "nota": "Versión del Unchained con el motor Fiendsmith (Top 4 Spijkenisse). Usa las MISMAS cartas que tu Unchained: se arma una u otra, no las dos a la vez. Por eso la app marca como «ocupadas» las cartas que ya están en el Unchained.",
+  "main": [
+    {
+      "id": 41165831,
+      "nombre": "Unchained Soul of Sharvara",
+      "cantidad": 3
+    },
+    {
+      "id": 31531914,
+      "nombre": "Unchained Oni of Shyma",
+      "cantidad": 3
+    },
+    {
+      "id": 42141493,
+      "nombre": "Mulcharmy Fuwalos",
+      "cantidad": 3
+    },
+    {
+      "id": 84192580,
+      "nombre": "Mulcharmy Purulia",
+      "cantidad": 3
+    },
+    {
+      "id": 14558127,
+      "nombre": "Ash Blossom & Joyous Spring",
+      "cantidad": 3
+    },
+    {
+      "id": 59438930,
+      "nombre": "Ghost Ogre & Snow Rabbit",
+      "cantidad": 3
+    },
+    {
+      "id": 27412542,
+      "nombre": "Abomination's Prison",
+      "cantidad": 3
+    },
+    {
+      "id": 67803035,
+      "nombre": "Reincarnation of the Unchained",
+      "cantidad": 3
+    },
+    {
+      "id": 60764609,
+      "nombre": "Fiendsmith Engraver",
+      "cantidad": 2
+    },
+    {
+      "id": 98567237,
+      "nombre": "Fiendsmith's Tract",
+      "cantidad": 2
+    },
+    {
+      "id": 88554436,
+      "nombre": "Unchained Soul of Shyama",
+      "cantidad": 1
+    },
+    {
+      "id": 1966438,
+      "nombre": "Abominable Unchained Soul",
+      "cantidad": 1
+    },
+    {
+      "id": 95136979,
+      "nombre": "Unchained Oni of Shara",
+      "cantidad": 1
+    },
+    {
+      "id": 68625623,
+      "nombre": "Unchained Zealot - Kamra",
+      "cantidad": 1
+    },
+    {
+      "id": 26236560,
+      "nombre": "Unchained Twins - Aruha",
+      "cantidad": 1
+    },
+    {
+      "id": 53624265,
+      "nombre": "Unchained Twins - Rakea",
+      "cantidad": 1
+    },
+    {
+      "id": 31588572,
+      "nombre": "Unchained Twins - Sarama",
+      "cantidad": 1
+    },
+    {
+      "id": 28803166,
+      "nombre": "Lacrima the Crimson Tears",
+      "cantidad": 1
+    },
+    {
+      "id": 97651498,
+      "nombre": "Fabled Lurrie",
+      "cantidad": 1
+    },
+    {
+      "id": 94145021,
+      "nombre": "Droll & Lock Bird",
+      "cantidad": 1
+    },
+    {
+      "id": 93898740,
+      "nombre": "Unchained Hunger",
+      "cantidad": 1
+    },
+    {
+      "id": 53417695,
+      "nombre": "Escape of the Unchained",
+      "cantidad": 1
+    }
+  ],
+  "extra": [
+    {
+      "id": 24269961,
+      "nombre": "Unchained Soul Lord of Yama",
+      "cantidad": 2
+    },
+    {
+      "id": 94014327,
+      "nombre": "Unchained Firelord of Yama",
+      "cantidad": 1
+    },
+    {
+      "id": 21419436,
+      "nombre": "Unchained Soul of Abominable Rage",
+      "cantidad": 1
+    },
+    {
+      "id": 67680512,
+      "nombre": "Unchained Soul of Rage",
+      "cantidad": 1
+    },
+    {
+      "id": 93084621,
+      "nombre": "Unchained Soul of Anguish",
+      "cantidad": 1
+    },
+    {
+      "id": 29479265,
+      "nombre": "Unchained Abomination",
+      "cantidad": 1
+    },
+    {
+      "id": 2772337,
+      "nombre": "Promethean Princess, Bestower of Flames",
+      "cantidad": 1
+    },
+    {
+      "id": 4731783,
+      "nombre": "A Bao A Qu, the Lightless Shadow",
+      "cantidad": 1
+    },
+    {
+      "id": 98127546,
+      "nombre": "Underworld Goddess of the Closed World",
+      "cantidad": 1
+    },
+    {
+      "id": 2463794,
+      "nombre": "Fiendsmith's Requiem",
+      "cantidad": 1
+    },
+    {
+      "id": 49867899,
+      "nombre": "Fiendsmith's Sequence",
+      "cantidad": 1
+    },
+    {
+      "id": 46640168,
+      "nombre": "Fiendsmith's Lacrima",
+      "cantidad": 1
+    },
+    {
+      "id": 82135803,
+      "nombre": "Fiendsmith's Desirae",
+      "cantidad": 1
+    },
+    {
+      "id": 46772449,
+      "nombre": "Evilswarm Exciton Knight",
+      "cantidad": 1
+    }
+  ],
+  "side": [
+    {
+      "id": 27204311,
+      "nombre": "Nibiru, the Primal Being",
+      "cantidad": 3
+    },
+    {
+      "id": 14883228,
+      "nombre": "Typhoon",
+      "cantidad": 3
+    },
+    {
+      "id": 13821299,
+      "nombre": "Trap Eater",
+      "cantidad": 2
+    },
+    {
+      "id": 87126721,
+      "nombre": "Mulcharmy Meowls",
+      "cantidad": 2
+    },
+    {
+      "id": 10045474,
+      "nombre": "Infinite Impermanence",
+      "cantidad": 3
+    },
+    {
+      "id": 14532163,
+      "nombre": "Lightning Storm",
+      "cantidad": 2
+    }
+  ],
+  "conseguir": [],
+  "sidePlan": [],
+  "guia": null,
+  "plan": {
+    "puesto": 3,
+    "nivel": "Variante",
+    "veredicto": "Segunda versión de tu Unchained (30-11-2026). Con el pedido del 30-11 tienes todo: Promethean Princess, Fiendsmith's Lacrima, 2 Trap Eater y Meowls llegan en ese pedido; el motor Fiendsmith (3 Engraver, 2 Tract, Lacrima the Crimson Tears, Fabled Lurrie, Requiem, Sequence, Desirae) sale del Yubel. No se compra nada.",
+    "cambios": [
+      "Lista del Top 4 Spijkenisse WCQ Regional (nov. 2026).",
+      "Side: en lugar de 3 Dominus Impulse (≈ $45 c/u) y 2 Pot of Sloth (≈ $68 c/u) van 3 Infinite Impermanence y 2 Lightning Storm, que ya tienes."
+    ]
+  },
+  "objetivo": {
+    "fuente": "Fiendsmith Unchained, Top 4 Spijkenisse WCQ Regional (YGOPRODeck, nov. 2026); side sin Dominus Impulse ni Pot of Sloth.",
+    "main": [
+      {
+        "id": 41165831,
+        "nombre": "Unchained Soul of Sharvara",
+        "cantidad": 3
+      },
+      {
+        "id": 31531914,
+        "nombre": "Unchained Oni of Shyma",
+        "cantidad": 3
+      },
+      {
+        "id": 42141493,
+        "nombre": "Mulcharmy Fuwalos",
+        "cantidad": 3
+      },
+      {
+        "id": 84192580,
+        "nombre": "Mulcharmy Purulia",
+        "cantidad": 3
+      },
+      {
+        "id": 14558127,
+        "nombre": "Ash Blossom & Joyous Spring",
+        "cantidad": 3
+      },
+      {
+        "id": 59438930,
+        "nombre": "Ghost Ogre & Snow Rabbit",
+        "cantidad": 3
+      },
+      {
+        "id": 27412542,
+        "nombre": "Abomination's Prison",
+        "cantidad": 3
+      },
+      {
+        "id": 67803035,
+        "nombre": "Reincarnation of the Unchained",
+        "cantidad": 3
+      },
+      {
+        "id": 60764609,
+        "nombre": "Fiendsmith Engraver",
+        "cantidad": 2
+      },
+      {
+        "id": 98567237,
+        "nombre": "Fiendsmith's Tract",
+        "cantidad": 2
+      },
+      {
+        "id": 88554436,
+        "nombre": "Unchained Soul of Shyama",
+        "cantidad": 1
+      },
+      {
+        "id": 1966438,
+        "nombre": "Abominable Unchained Soul",
+        "cantidad": 1
+      },
+      {
+        "id": 95136979,
+        "nombre": "Unchained Oni of Shara",
+        "cantidad": 1
+      },
+      {
+        "id": 68625623,
+        "nombre": "Unchained Zealot - Kamra",
+        "cantidad": 1
+      },
+      {
+        "id": 26236560,
+        "nombre": "Unchained Twins - Aruha",
+        "cantidad": 1
+      },
+      {
+        "id": 53624265,
+        "nombre": "Unchained Twins - Rakea",
+        "cantidad": 1
+      },
+      {
+        "id": 31588572,
+        "nombre": "Unchained Twins - Sarama",
+        "cantidad": 1
+      },
+      {
+        "id": 28803166,
+        "nombre": "Lacrima the Crimson Tears",
+        "cantidad": 1
+      },
+      {
+        "id": 97651498,
+        "nombre": "Fabled Lurrie",
+        "cantidad": 1
+      },
+      {
+        "id": 94145021,
+        "nombre": "Droll & Lock Bird",
+        "cantidad": 1
+      },
+      {
+        "id": 93898740,
+        "nombre": "Unchained Hunger",
+        "cantidad": 1
+      },
+      {
+        "id": 53417695,
+        "nombre": "Escape of the Unchained",
+        "cantidad": 1
+      }
+    ],
+    "extra": [
+      {
+        "id": 24269961,
+        "nombre": "Unchained Soul Lord of Yama",
+        "cantidad": 2
+      },
+      {
+        "id": 94014327,
+        "nombre": "Unchained Firelord of Yama",
+        "cantidad": 1
+      },
+      {
+        "id": 21419436,
+        "nombre": "Unchained Soul of Abominable Rage",
+        "cantidad": 1
+      },
+      {
+        "id": 67680512,
+        "nombre": "Unchained Soul of Rage",
+        "cantidad": 1
+      },
+      {
+        "id": 93084621,
+        "nombre": "Unchained Soul of Anguish",
+        "cantidad": 1
+      },
+      {
+        "id": 29479265,
+        "nombre": "Unchained Abomination",
+        "cantidad": 1
+      },
+      {
+        "id": 2772337,
+        "nombre": "Promethean Princess, Bestower of Flames",
+        "cantidad": 1
+      },
+      {
+        "id": 4731783,
+        "nombre": "A Bao A Qu, the Lightless Shadow",
+        "cantidad": 1
+      },
+      {
+        "id": 98127546,
+        "nombre": "Underworld Goddess of the Closed World",
+        "cantidad": 1
+      },
+      {
+        "id": 2463794,
+        "nombre": "Fiendsmith's Requiem",
+        "cantidad": 1
+      },
+      {
+        "id": 49867899,
+        "nombre": "Fiendsmith's Sequence",
+        "cantidad": 1
+      },
+      {
+        "id": 46640168,
+        "nombre": "Fiendsmith's Lacrima",
+        "cantidad": 1
+      },
+      {
+        "id": 82135803,
+        "nombre": "Fiendsmith's Desirae",
+        "cantidad": 1
+      },
+      {
+        "id": 46772449,
+        "nombre": "Evilswarm Exciton Knight",
+        "cantidad": 1
+      }
+    ],
+    "side": [
+      {
+        "id": 27204311,
+        "nombre": "Nibiru, the Primal Being",
+        "cantidad": 3
+      },
+      {
+        "id": 14883228,
+        "nombre": "Typhoon",
+        "cantidad": 3
+      },
+      {
+        "id": 13821299,
+        "nombre": "Trap Eater",
+        "cantidad": 2
+      },
+      {
+        "id": 87126721,
+        "nombre": "Mulcharmy Meowls",
+        "cantidad": 2
+      },
+      {
+        "id": 10045474,
+        "nombre": "Infinite Impermanence",
+        "cantidad": 3
+      },
+      {
+        "id": 14532163,
+        "nombre": "Lightning Storm",
+        "cantidad": 2
+      }
+    ]
+  },
+  "comparteCaja": "unchained"
+}

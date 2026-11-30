@@ -1,0 +1,434 @@
+{
+  "id": "unchained-superpoly",
+  "nombre": "Unchained Super Poly",
+  "tipo": "Control",
+  "funda": "",
+  "comparteCaja": "unchained",
+  "nota": "Versión del Unchained con 3 Super Polymerization (ganador Fredericton WCQ, 28-11-2026). Usa las mismas cartas que tu Unchained: se arma una u otra.",
+  "main": [
+    {
+      "id": 41165831,
+      "nombre": "Unchained Soul of Sharvara",
+      "cantidad": 3
+    },
+    {
+      "id": 88554436,
+      "nombre": "Unchained Soul of Shyama",
+      "cantidad": 1
+    },
+    {
+      "id": 1966438,
+      "nombre": "Abominable Unchained Soul",
+      "cantidad": 1
+    },
+    {
+      "id": 68625623,
+      "nombre": "Unchained Zealot - Kamra",
+      "cantidad": 2
+    },
+    {
+      "id": 31531914,
+      "nombre": "Unchained Oni of Shyma",
+      "cantidad": 3
+    },
+    {
+      "id": 95136979,
+      "nombre": "Unchained Oni of Shara",
+      "cantidad": 1
+    },
+    {
+      "id": 26236560,
+      "nombre": "Unchained Twins - Aruha",
+      "cantidad": 3
+    },
+    {
+      "id": 53624265,
+      "nombre": "Unchained Twins - Rakea",
+      "cantidad": 1
+    },
+    {
+      "id": 31588572,
+      "nombre": "Unchained Twins - Sarama",
+      "cantidad": 1
+    },
+    {
+      "id": 42141493,
+      "nombre": "Mulcharmy Fuwalos",
+      "cantidad": 3
+    },
+    {
+      "id": 14558127,
+      "nombre": "Ash Blossom & Joyous Spring",
+      "cantidad": 3
+    },
+    {
+      "id": 59438930,
+      "nombre": "Ghost Ogre & Snow Rabbit",
+      "cantidad": 3
+    },
+    {
+      "id": 94145021,
+      "nombre": "Droll & Lock Bird",
+      "cantidad": 1
+    },
+    {
+      "id": 27412542,
+      "nombre": "Abomination's Prison",
+      "cantidad": 3
+    },
+    {
+      "id": 67803035,
+      "nombre": "Reincarnation of the Unchained",
+      "cantidad": 3
+    },
+    {
+      "id": 48130397,
+      "nombre": "Super Polymerization",
+      "cantidad": 3
+    },
+    {
+      "id": 14883228,
+      "nombre": "Typhoon",
+      "cantidad": 3
+    },
+    {
+      "id": 93898740,
+      "nombre": "Unchained Hunger",
+      "cantidad": 1
+    },
+    {
+      "id": 80801743,
+      "nombre": "Abominable Chamber of the Unchained",
+      "cantidad": 1
+    },
+    {
+      "id": 53417695,
+      "nombre": "Escape of the Unchained",
+      "cantidad": 1
+    }
+  ],
+  "extra": [
+    {
+      "id": 24269961,
+      "nombre": "Unchained Soul Lord of Yama",
+      "cantidad": 3
+    },
+    {
+      "id": 94014327,
+      "nombre": "Unchained Firelord of Yama",
+      "cantidad": 1
+    },
+    {
+      "id": 21419436,
+      "nombre": "Unchained Soul of Abominable Rage",
+      "cantidad": 1
+    },
+    {
+      "id": 67680512,
+      "nombre": "Unchained Soul of Rage",
+      "cantidad": 1
+    },
+    {
+      "id": 93084621,
+      "nombre": "Unchained Soul of Anguish",
+      "cantidad": 1
+    },
+    {
+      "id": 29301450,
+      "nombre": "S:P Little Knight",
+      "cantidad": 1
+    },
+    {
+      "id": 54757758,
+      "nombre": "Mudragon of the Swamp",
+      "cantidad": 1
+    },
+    {
+      "id": 11765832,
+      "nombre": "Garura, Wings of Resonant Life",
+      "cantidad": 1
+    },
+    {
+      "id": 95793022,
+      "nombre": "World Chalice Guardragon Almarduke",
+      "cantidad": 1
+    },
+    {
+      "id": 46772449,
+      "nombre": "Evilswarm Exciton Knight",
+      "cantidad": 1
+    },
+    {
+      "id": 37926346,
+      "nombre": "Steelswarm Roach",
+      "cantidad": 1
+    },
+    {
+      "id": 93039339,
+      "nombre": "Super Starslayer TY-PHON - Sky Crisis",
+      "cantidad": 1
+    },
+    {
+      "id": 93483212,
+      "nombre": "Odin, Father of the Aesir",
+      "cantidad": 1
+    }
+  ],
+  "side": [
+    {
+      "id": 89019964,
+      "nombre": "Unchained Soul of Disaster",
+      "cantidad": 1
+    },
+    {
+      "id": 78661339,
+      "nombre": "Fantastical Dragon Phantazmay",
+      "cantidad": 3
+    },
+    {
+      "id": 84192580,
+      "nombre": "Mulcharmy Purulia",
+      "cantidad": 3
+    },
+    {
+      "id": 18144507,
+      "nombre": "Harpie's Feather Duster",
+      "cantidad": 1
+    },
+    {
+      "id": 43455065,
+      "nombre": "Magical Spring",
+      "cantidad": 1
+    },
+    {
+      "id": 4227096,
+      "nombre": "Mistaken Arrest",
+      "cantidad": 3
+    },
+    {
+      "id": 83319154,
+      "nombre": "Annihilate Retroglight",
+      "cantidad": 3
+    }
+  ],
+  "conseguir": [],
+  "sidePlan": [],
+  "guia": null,
+  "plan": {
+    "puesto": 4,
+    "nivel": "Variante",
+    "veredicto": "Variante con Super Polymerization: le roba monstruos al rival para fusionar y no se puede responder. Para Claude es la versión que mejor aguanta a futuro (30-11-2026). Faltan ≈ $16: Steelswarm Roach, Odin, World Chalice Guardragon Almarduke, 3 Fantastical Dragon Phantazmay y del side 3 Annihilate Retroglight y Magical Spring (≈ $9, la única cara).",
+    "cambios": [
+      "Lista exacta del 1.er puesto en Fredericton WCQ Regional (28-11-2026, YGOPRODeck)."
+    ]
+  },
+  "objetivo": {
+    "fuente": "Unchained, 1.er puesto Fredericton WCQ Regional (28-11-2026), Unchained  / Fredericton WCQ Regional 1st Place",
+    "main": [
+      {
+        "id": 41165831,
+        "nombre": "Unchained Soul of Sharvara",
+        "cantidad": 3
+      },
+      {
+        "id": 88554436,
+        "nombre": "Unchained Soul of Shyama",
+        "cantidad": 1
+      },
+      {
+        "id": 1966438,
+        "nombre": "Abominable Unchained Soul",
+        "cantidad": 1
+      },
+      {
+        "id": 68625623,
+        "nombre": "Unchained Zealot - Kamra",
+        "cantidad": 2
+      },
+      {
+        "id": 31531914,
+        "nombre": "Unchained Oni of Shyma",
+        "cantidad": 3
+      },
+      {
+        "id": 95136979,
+        "nombre": "Unchained Oni of Shara",
+        "cantidad": 1
+      },
+      {
+        "id": 26236560,
+        "nombre": "Unchained Twins - Aruha",
+        "cantidad": 3
+      },
+      {
+        "id": 53624265,
+        "nombre": "Unchained Twins - Rakea",
+        "cantidad": 1
+      },
+      {
+        "id": 31588572,
+        "nombre": "Unchained Twins - Sarama",
+        "cantidad": 1
+      },
+      {
+        "id": 42141493,
+        "nombre": "Mulcharmy Fuwalos",
+        "cantidad": 3
+      },
+      {
+        "id": 14558127,
+        "nombre": "Ash Blossom & Joyous Spring",
+        "cantidad": 3
+      },
+      {
+        "id": 59438930,
+        "nombre": "Ghost Ogre & Snow Rabbit",
+        "cantidad": 3
+      },
+      {
+        "id": 94145021,
+        "nombre": "Droll & Lock Bird",
+        "cantidad": 1
+      },
+      {
+        "id": 27412542,
+        "nombre": "Abomination's Prison",
+        "cantidad": 3
+      },
+      {
+        "id": 67803035,
+        "nombre": "Reincarnation of the Unchained",
+        "cantidad": 3
+      },
+      {
+        "id": 48130397,
+        "nombre": "Super Polymerization",
+        "cantidad": 3
+      },
+      {
+        "id": 14883228,
+        "nombre": "Typhoon",
+        "cantidad": 3
+      },
+      {
+        "id": 93898740,
+        "nombre": "Unchained Hunger",
+        "cantidad": 1
+      },
+      {
+        "id": 80801743,
+        "nombre": "Abominable Chamber of the Unchained",
+        "cantidad": 1
+      },
+      {
+        "id": 53417695,
+        "nombre": "Escape of the Unchained",
+        "cantidad": 1
+      }
+    ],
+    "extra": [
+      {
+        "id": 24269961,
+        "nombre": "Unchained Soul Lord of Yama",
+        "cantidad": 3
+      },
+      {
+        "id": 94014327,
+        "nombre": "Unchained Firelord of Yama",
+        "cantidad": 1
+      },
+      {
+        "id": 21419436,
+        "nombre": "Unchained Soul of Abominable Rage",
+        "cantidad": 1
+      },
+      {
+        "id": 67680512,
+        "nombre": "Unchained Soul of Rage",
+        "cantidad": 1
+      },
+      {
+        "id": 93084621,
+        "nombre": "Unchained Soul of Anguish",
+        "cantidad": 1
+      },
+      {
+        "id": 29301450,
+        "nombre": "S:P Little Knight",
+        "cantidad": 1
+      },
+      {
+        "id": 54757758,
+        "nombre": "Mudragon of the Swamp",
+        "cantidad": 1
+      },
+      {
+        "id": 11765832,
+        "nombre": "Garura, Wings of Resonant Life",
+        "cantidad": 1
+      },
+      {
+        "id": 95793022,
+        "nombre": "World Chalice Guardragon Almarduke",
+        "cantidad": 1
+      },
+      {
+        "id": 46772449,
+        "nombre": "Evilswarm Exciton Knight",
+        "cantidad": 1
+      },
+      {
+        "id": 37926346,
+        "nombre": "Steelswarm Roach",
+        "cantidad": 1
+      },
+      {
+        "id": 93039339,
+        "nombre": "Super Starslayer TY-PHON - Sky Crisis",
+        "cantidad": 1
+      },
+      {
+        "id": 93483212,
+        "nombre": "Odin, Father of the Aesir",
+        "cantidad": 1
+      }
+    ],
+    "side": [
+      {
+        "id": 89019964,
+        "nombre": "Unchained Soul of Disaster",
+        "cantidad": 1
+      },
+      {
+        "id": 78661339,
+        "nombre": "Fantastical Dragon Phantazmay",
+        "cantidad": 3
+      },
+      {
+        "id": 84192580,
+        "nombre": "Mulcharmy Purulia",
+        "cantidad": 3
+      },
+      {
+        "id": 18144507,
+        "nombre": "Harpie's Feather Duster",
+        "cantidad": 1
+      },
+      {
+        "id": 43455065,
+        "nombre": "Magical Spring",
+        "cantidad": 1
+      },
+      {
+        "id": 4227096,
+        "nombre": "Mistaken Arrest",
+        "cantidad": 3
+      },
+      {
+        "id": 83319154,
+        "nombre": "Annihilate Retroglight",
+        "cantidad": 3
+      }
+    ]
+  }
+}
